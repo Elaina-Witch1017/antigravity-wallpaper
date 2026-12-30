@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-wallpaper",
+  "displayName": "Antigravity 壁纸工坊",
+  "version": "1.3.0",
+  "description": "Antigravity 界面自定义壁纸插件：直连 Wallpaper Engine 动态视频与 Scene 场景壁纸库，支持单解码器 4K 视频同步、高刷屏帧率上限与后台失焦休眠、实时运行状态回传、悬停播放 GIF 缩略图、LRU 解包缓存自动清理、单壁纸独立参数、平滑淡入淡出与一键恢复默认界面。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开壁纸工坊面板，直接选用 Wallpaper Engine 里的壁纸",
+    "同步 Wallpaper Engine 当前桌面壁纸到 Antigravity",
+    "把当前壁纸的透明度调柔和一点",
+    "帮我恢复 Antigravity 默认界面"
+  ]
+}
